@@ -1,0 +1,46 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+input { width: 90%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px; }
+button { width: 100%; padding: 10px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; margin-bottom: 5px; }
+button.secondary { background: #6c757d; }
+#feedback-message { font-weight: bold; margin-top: 15px; min-height: 20px; }
+.stats { display: flex; justify-content: space-around; font-size: 0.9rem; border-bottom: 1px solid #eee; margin-bottom: 15px; }
+
+.limit-reached {
+    animation: flash red 0.5s;
+}
+
+@keyframes flash {
+    0% { background-color: white; }
+    50% { background-color: #ffcccc; }
+    100% { background-color: white; }
+}
+
+#player-container {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.time-badge {
+    background: #007bff;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+#song-details {
+    color: black;
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+#song-info {
+    text-align: center;
+}
